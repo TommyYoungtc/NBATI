@@ -1,0 +1,17 @@
+# OpenClaw agent workspace metadata
+.openclaw/
+BOOTSTRAP.md
+HEARTBEAT.md
+MEMORY.md
+memory/
+
+# Agent identity files
+AGENTS.md
+SOUL.md
+TOOLS.md
+USER.md
+IDENTITY.md
+
+# OS junk
+.DS_Store
+Thumbs.db

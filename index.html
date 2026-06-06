@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>HoopType 32 — NBA 球星人格测试</title>
+  <meta name="description" content="20道题测你的球场人格最像哪位NBA球星。仅供娱乐。" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== HOME ========== -->
+  <div id="home" class="panel active">
+    <div class="home-inner">
+      <div class="home-emoji">🏀</div>
+      <h1 class="home-title">HoopType 32</h1>
+      <p class="home-subtitle">20 道题，看看你的球场人格最像哪位 NBA 球星</p>
+      <p class="home-disclaimer">
+        ⚠️ 本测试仅供娱乐，不代表真实心理测评，<br>与 NBA™ 或球员本人无官方关联。
+      </p>
+      <button id="btn-start" class="btn btn-primary btn-large">开始测试</button>
+    </div>
+  </div>
+
+  <!-- ========== QUIZ ========== -->
+  <div id="quiz" class="panel">
+    <!-- header -->
+    <div class="quiz-header">
+      <div class="progress-wrap">
+        <div class="progress-bar" id="progress-bar" style="width:0%"></div>
+      </div>
+      <span class="progress-text" id="progress-text">0 / 20</span>
+    </div>
+
+    <!-- question -->
+    <div class="question-card" id="question-card">
+      <h2 class="question-number" id="question-number">第 1 题</h2>
+      <p class="question-text" id="question-text"></p>
+    </div>
+
+    <!-- options -->
+    <div class="options" id="options"></div>
+
+    <!-- nav buttons -->
+    <div class="quiz-nav">
+      <button id="btn-prev" class="btn btn-secondary" disabled>← 上一题</button>
+      <button id="btn-next" class="btn btn-primary">下一题 →</button>
+    </div>
+  </div>
+
+  <!-- ========== RESULT ========== -->
+  <div id="result" class="panel">
+    <div class="result-banner" id="result-banner">
+      <div class="result-emoji" id="result-emoji"></div>
+      <h2 class="result-player" id="result-player"></h2>
+      <div class="result-code" id="result-code"></div>
+    </div>
+
+    <div class="result-card">
+      <h3 class="result-title" id="result-title"></h3>
+      <p class="result-tagline" id="result-tagline"></p>
+    </div>
+
+    <div class="result-card">
+      <h4>🏷️ 人格特点</h4>
+      <div class="traits" id="result-traits"></div>
+    </div>
+
+    <div class="result-card">
+      <h4>✅ 优势</h4>
+      <ul id="result-strengths"></ul>
+    </div>
+
+    <div class="result-card">
+      <h4>⚠️ 可能盲点</h4>
+      <ul id="result-blindspots"></ul>
+    </div>
+
+    <div class="result-card">
+      <h4>💼 工作 / 学习风格</h4>
+      <p id="result-workStyle"></p>
+    </div>
+
+    <div class="result-card">
+      <h4>🤝 关系 / 团队风格</h4>
+      <p id="result-relationshipStyle"></p>
+    </div>
+
+    <div class="result-card">
+      <h4>🔑 你的球场关键词</h4>
+      <p id="result-keywords"></p>
+    </div>
+
+    <div class="result-actions">
+      <button id="btn-copy" class="btn btn-secondary">📋 复制分享文案</button>
+      <button id="btn-retake" class="btn btn-primary">🔄 重新测试</button>
+    </div>
+  </div>
+
+  <!-- ========== TOAST ========== -->
+  <div id="toast" class="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
